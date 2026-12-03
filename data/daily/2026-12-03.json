@@ -1,0 +1,159 @@
+{
+  "fetch_time": "2026-12-03T18:45:01.967638",
+  "hkex_short_selling": {
+    "date": "2026-12-03",
+    "stock": {
+      "code": "1810",
+      "name": "XIAOMI",
+      "short_shares": 42453800,
+      "short_turnover_hkd": 1045554040,
+      "implied_price": 24.63
+    },
+    "market": {}
+  },
+  "sfc_short_position": null,
+  "stock_prices": [
+    {
+      "date": "2026-11-20",
+      "close": 27.64,
+      "volume": 157739608,
+      "high": 28.3,
+      "low": 27.4,
+      "open": 28.2
+    },
+    {
+      "date": "2026-11-23",
+      "close": 27.52,
+      "volume": 132508409,
+      "high": 27.7,
+      "low": 26.8,
+      "open": 27.16
+    },
+    {
+      "date": "2026-11-24",
+      "close": 26.5,
+      "volume": 232838214,
+      "high": 27.84,
+      "low": 25.9,
+      "open": 27.52
+    },
+    {
+      "date": "2026-11-25",
+      "close": 26.56,
+      "volume": 247095958,
+      "high": 28.66,
+      "low": 26.46,
+      "open": 26.86
+    },
+    {
+      "date": "2026-11-26",
+      "close": 26.6,
+      "volume": 127000381,
+      "high": 27.72,
+      "low": 26.58,
+      "open": 27.2
+    },
+    {
+      "date": "2026-11-27",
+      "close": 27.8,
+      "volume": 181971325,
+      "high": 27.84,
+      "low": 26.24,
+      "open": 26.3
+    },
+    {
+      "date": "2026-11-30",
+      "close": 26.72,
+      "volume": 287109512,
+      "high": 27.7,
+      "low": 25.96,
+      "open": 27.68
+    },
+    {
+      "date": "2026-12-01",
+      "close": 25.66,
+      "volume": 181098766,
+      "high": 26.16,
+      "low": 25.38,
+      "open": 26.0
+    },
+    {
+      "date": "2026-12-02",
+      "close": 24.92,
+      "volume": 181749918,
+      "high": 25.74,
+      "low": 24.78,
+      "open": 25.34
+    },
+    {
+      "date": "2026-12-03",
+      "close": 24.44,
+      "volume": 164757355,
+      "high": 25.24,
+      "low": 24.18,
+      "open": 25.0
+    }
+  ],
+  "events": [
+    {
+      "date": "03/12/2026",
+      "title": "Announcements and Notices - [Rights Issue]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301965.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Monthly Returns",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301963.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Monthly Returns",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301917.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Monthly Returns",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301815.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Monthly Returns",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301807.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Circulars - [Other]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301795.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Financial Statements/ESG Information - [Interim/Half-Year Report]",
+      "type": "earnings",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301757.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Monthly Returns",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301711.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Monthly Returns",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301703.pdf"
+    },
+    {
+      "date": "03/12/2026",
+      "title": "Proxy Forms",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1203/2026120301642.pdf"
+    }
+  ]
+}
