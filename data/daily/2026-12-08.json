@@ -1,0 +1,149 @@
+{
+  "fetch_time": "2026-12-08T06:11:32.256311",
+  "hkex_short_selling": null,
+  "sfc_short_position": null,
+  "stock_prices": [
+    {
+      "date": "2026-11-24",
+      "close": 26.5,
+      "volume": 232838214,
+      "high": 27.84,
+      "low": 25.9,
+      "open": 27.52
+    },
+    {
+      "date": "2026-11-25",
+      "close": 26.56,
+      "volume": 247095958,
+      "high": 28.66,
+      "low": 26.46,
+      "open": 26.86
+    },
+    {
+      "date": "2026-11-26",
+      "close": 26.6,
+      "volume": 127000381,
+      "high": 27.72,
+      "low": 26.58,
+      "open": 27.2
+    },
+    {
+      "date": "2026-11-27",
+      "close": 27.8,
+      "volume": 181971325,
+      "high": 27.84,
+      "low": 26.24,
+      "open": 26.3
+    },
+    {
+      "date": "2026-11-30",
+      "close": 26.72,
+      "volume": 287109512,
+      "high": 27.7,
+      "low": 25.96,
+      "open": 27.68
+    },
+    {
+      "date": "2026-12-01",
+      "close": 25.66,
+      "volume": 181098766,
+      "high": 26.16,
+      "low": 25.38,
+      "open": 26.0
+    },
+    {
+      "date": "2026-12-02",
+      "close": 24.92,
+      "volume": 181749918,
+      "high": 25.74,
+      "low": 24.78,
+      "open": 25.34
+    },
+    {
+      "date": "2026-12-03",
+      "close": 24.44,
+      "volume": 164718155,
+      "high": 25.24,
+      "low": 24.18,
+      "open": 25.0
+    },
+    {
+      "date": "2026-12-04",
+      "close": 24.02,
+      "volume": 258593674,
+      "high": 24.88,
+      "low": 23.72,
+      "open": 24.22
+    },
+    {
+      "date": "2026-12-07",
+      "close": 24.2,
+      "volume": 201846970,
+      "high": 24.68,
+      "low": 23.56,
+      "open": 24.02
+    }
+  ],
+  "events": [
+    {
+      "date": "07/12/2026",
+      "title": "Announcements and Notices - [Other - Business Update]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701651.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Announcements and Notices - [Other - Business Update / Suspension]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701645.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Announcements and Notices - [Delay in Dispatch of Circular or other Document / Continuing Connected ...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701617.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Announcements and Notices - [Inside Information / Suspension]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701613.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Company Information Sheet",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701579.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Next Day Disclosure Returns - [Others]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701571.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Announcements and Notices - [Placing / Issue of Shares under a General Mandate]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701563.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Announcements and Notices - [Other - Miscellaneous]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701455.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Next Day Disclosure Returns - [Others]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701381.pdf"
+    },
+    {
+      "date": "07/12/2026",
+      "title": "Announcements and Notices - [Issue of Shares under a General Mandate / Placing]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1207/2026120701307.pdf"
+    }
+  ]
+}
