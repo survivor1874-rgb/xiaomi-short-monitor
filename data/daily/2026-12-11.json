@@ -1,0 +1,149 @@
+{
+  "fetch_time": "2026-12-11T10:04:35.613176",
+  "hkex_short_selling": null,
+  "sfc_short_position": null,
+  "stock_prices": [
+    {
+      "date": "2026-11-30",
+      "close": 26.72,
+      "volume": 287109512,
+      "high": 27.7,
+      "low": 25.96,
+      "open": 27.68
+    },
+    {
+      "date": "2026-12-01",
+      "close": 25.66,
+      "volume": 181098766,
+      "high": 26.16,
+      "low": 25.38,
+      "open": 26.0
+    },
+    {
+      "date": "2026-12-02",
+      "close": 24.92,
+      "volume": 181749918,
+      "high": 25.74,
+      "low": 24.78,
+      "open": 25.34
+    },
+    {
+      "date": "2026-12-03",
+      "close": 24.44,
+      "volume": 164718155,
+      "high": 25.24,
+      "low": 24.18,
+      "open": 25.0
+    },
+    {
+      "date": "2026-12-04",
+      "close": 24.02,
+      "volume": 258593674,
+      "high": 24.88,
+      "low": 23.72,
+      "open": 24.22
+    },
+    {
+      "date": "2026-12-07",
+      "close": 24.2,
+      "volume": 201846970,
+      "high": 24.68,
+      "low": 23.56,
+      "open": 24.02
+    },
+    {
+      "date": "2026-12-08",
+      "close": 24.96,
+      "volume": 176629048,
+      "high": 25.36,
+      "low": 24.24,
+      "open": 24.24
+    },
+    {
+      "date": "2026-12-09",
+      "close": 24.66,
+      "volume": 104596583,
+      "high": 25.38,
+      "low": 24.64,
+      "open": 25.02
+    },
+    {
+      "date": "2026-12-10",
+      "close": 24.28,
+      "volume": 86986340,
+      "high": 24.72,
+      "low": 24.24,
+      "open": 24.52
+    },
+    {
+      "date": "2026-12-11",
+      "close": 23.86,
+      "volume": 17826954,
+      "high": 23.98,
+      "low": 23.72,
+      "open": 23.8
+    }
+  ],
+  "events": [
+    {
+      "date": "10/12/2026",
+      "title": "Announcements and Notices - [Results of EGM/SGM]",
+      "type": "earnings",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001525.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Announcements and Notices - [Capital Reorganisation / Change in Board Lot Size / Rights Issue / Trad...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001511.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Company Information Sheet",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001497.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Announcements and Notices - [Sufficiency of Public Float]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001493.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
+      "type": "earnings",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001309.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Monthly Returns",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001253.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Announcements and Notices - [Closure of Books or Change of Book Closure Period]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001243.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Announcements and Notices - [Other - Miscellaneous]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001139.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Circulars - [Other]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001105.pdf"
+    },
+    {
+      "date": "10/12/2026",
+      "title": "Circulars - [Other]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1210/2026121001099.pdf"
+    }
+  ]
+}
