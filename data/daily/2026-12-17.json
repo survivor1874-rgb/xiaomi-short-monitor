@@ -1,16 +1,18 @@
 {
-  "fetch_time": "2026-12-17T03:11:27.136966",
-  "hkex_short_selling": null,
+  "fetch_time": "2026-12-17T23:27:25.151702",
+  "hkex_short_selling": {
+    "date": "2026-12-17",
+    "stock": {
+      "code": "1810",
+      "name": "XIAOMI",
+      "short_shares": 43061400,
+      "short_turnover_hkd": 1046912676,
+      "implied_price": 24.31
+    },
+    "market": {}
+  },
   "sfc_short_position": null,
   "stock_prices": [
-    {
-      "date": "2026-12-03",
-      "close": 24.44,
-      "volume": 164718155,
-      "high": 25.24,
-      "low": 24.18,
-      "open": 25.0
-    },
     {
       "date": "2026-12-04",
       "close": 24.02,
@@ -77,73 +79,81 @@
     },
     {
       "date": "2026-12-16",
-      "close": NaN,
-      "volume": 73791910,
-      "high": NaN,
-      "low": NaN,
-      "open": NaN
+      "close": 24.64,
+      "volume": 73791310,
+      "high": 24.94,
+      "low": 24.36,
+      "open": 24.94
+    },
+    {
+      "date": "2026-12-17",
+      "close": 24.16,
+      "volume": 90579489,
+      "high": 24.62,
+      "low": 24.14,
+      "open": 24.4
     }
   ],
   "events": [
     {
-      "date": "16/12/2026",
-      "title": "Announcements and Notices - [Issue of Shares under a General Mandate]",
+      "date": "17/12/2026",
+      "title": "Announcements and Notices - [Delay in Dispatch of Circular or other Document / Capital Reorganisatio...",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121601425.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701581.pdf"
     },
     {
-      "date": "16/12/2026",
-      "title": "Announcements and Notices - [Results of AGM]",
-      "type": "earnings",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121601387.pdf"
-    },
-    {
-      "date": "16/12/2026",
-      "title": "Announcements and Notices - [Continuing Connected Transaction / Other - Miscellaneous]",
-      "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121601167.pdf"
-    },
-    {
-      "date": "16/12/2026",
-      "title": "Next Day Disclosure Returns - [Share Buyback]",
-      "type": "buyback",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121601095.pdf"
-    },
-    {
-      "date": "16/12/2026",
-      "title": "Announcements and Notices - [Discloseable Transaction / Connected Transaction]",
-      "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121601093.pdf"
-    },
-    {
-      "date": "16/12/2026",
-      "title": "Announcements and Notices - [Change in a Director&#x27;s or Supervisor&#x27;s Biographical Details]",
-      "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121600879.pdf"
-    },
-    {
-      "date": "16/12/2026",
-      "title": "Announcements and Notices - [Other - Business Update]",
-      "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121600873.pdf"
-    },
-    {
-      "date": "16/12/2026",
-      "title": "Announcements and Notices - [Date of Board Meeting]",
-      "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121600614.pdf"
-    },
-    {
-      "date": "16/12/2026",
+      "date": "17/12/2026",
       "title": "Announcements and Notices - [Discloseable Transaction]",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121600540.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701545.pdf"
     },
     {
-      "date": "16/12/2026",
-      "title": "Documents on Display",
+      "date": "17/12/2026",
+      "title": "Announcements and Notices - [Other - Miscellaneous]",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1216/2026121600420.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701433.pdf"
+    },
+    {
+      "date": "17/12/2026",
+      "title": "Next Day Disclosure Returns - [Share Buyback]",
+      "type": "buyback",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701431.pdf"
+    },
+    {
+      "date": "17/12/2026",
+      "title": "Announcements and Notices - [Other - Business Update / Suspension]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701273.pdf"
+    },
+    {
+      "date": "17/12/2026",
+      "title": "Announcements and Notices - [Inside Information]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701203.pdf"
+    },
+    {
+      "date": "17/12/2026",
+      "title": "Announcements and Notices - [Amendment of Constitutional Documents]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701197.pdf"
+    },
+    {
+      "date": "17/12/2026",
+      "title": "Announcements and Notices - [Final Results]",
+      "type": "earnings",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701185.pdf"
+    },
+    {
+      "date": "17/12/2026",
+      "title": "Circulars - [Other]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701039.pdf"
+    },
+    {
+      "date": "17/12/2026",
+      "title": "Circulars - [Other]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1217/2026121701017.pdf"
     }
   ]
 }
