@@ -1,0 +1,159 @@
+{
+  "fetch_time": "2026-12-18T23:27:25.614785",
+  "hkex_short_selling": {
+    "date": "2026-12-18",
+    "stock": {
+      "code": "1810",
+      "name": "XIAOMI",
+      "short_shares": 27943000,
+      "short_turnover_hkd": 679905176,
+      "implied_price": 24.33
+    },
+    "market": {}
+  },
+  "sfc_short_position": null,
+  "stock_prices": [
+    {
+      "date": "2026-12-07",
+      "close": 24.2,
+      "volume": 201846970,
+      "high": 24.68,
+      "low": 23.56,
+      "open": 24.02
+    },
+    {
+      "date": "2026-12-08",
+      "close": 24.96,
+      "volume": 176629048,
+      "high": 25.36,
+      "low": 24.24,
+      "open": 24.24
+    },
+    {
+      "date": "2026-12-09",
+      "close": 24.66,
+      "volume": 104596583,
+      "high": 25.38,
+      "low": 24.64,
+      "open": 25.02
+    },
+    {
+      "date": "2026-12-10",
+      "close": 24.28,
+      "volume": 86986340,
+      "high": 24.72,
+      "low": 24.24,
+      "open": 24.52
+    },
+    {
+      "date": "2026-12-11",
+      "close": 24.1,
+      "volume": 114900514,
+      "high": 24.28,
+      "low": 23.72,
+      "open": 23.8
+    },
+    {
+      "date": "2026-12-14",
+      "close": 25.2,
+      "volume": 153769295,
+      "high": 25.54,
+      "low": 24.32,
+      "open": 24.34
+    },
+    {
+      "date": "2026-12-15",
+      "close": 25.1,
+      "volume": 81869965,
+      "high": 25.36,
+      "low": 24.84,
+      "open": 24.9
+    },
+    {
+      "date": "2026-12-16",
+      "close": 24.64,
+      "volume": 73791310,
+      "high": 24.94,
+      "low": 24.36,
+      "open": 24.94
+    },
+    {
+      "date": "2026-12-17",
+      "close": 24.16,
+      "volume": 90579089,
+      "high": 24.62,
+      "low": 24.14,
+      "open": 24.4
+    },
+    {
+      "date": "2026-12-18",
+      "close": 24.22,
+      "volume": 104762651,
+      "high": 24.78,
+      "low": 24.14,
+      "open": 24.4
+    }
+  ],
+  "events": [
+    {
+      "date": "18/12/2026",
+      "title": "Announcements and Notices - [Continuing Connected Transaction / Amendment of Constitutional Document...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801811.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Announcements and Notices - [Discloseable Transaction]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801771.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Announcements and Notices - [Other - Business Update]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801759.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Announcements and Notices - [Inside Information / Other - Miscellaneous / Suspension]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801693.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Next Day Disclosure Returns - [Share Buyback]",
+      "type": "buyback",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801615.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Announcements and Notices - [Date of Board Meeting / Dividend or Distribution]",
+      "type": "dividend",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801597.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Announcements and Notices - [Capital Reorganisation / Trading Arrangements (other than Change in Boa...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801585.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Constitutional Documents",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801551.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Company Information Sheet",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801529.pdf"
+    },
+    {
+      "date": "18/12/2026",
+      "title": "Announcements and Notices - [Placing / Issue of Shares under a Specific Mandate]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1218/2026121801527.pdf"
+    }
+  ]
+}
