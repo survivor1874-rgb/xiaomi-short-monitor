@@ -1,0 +1,149 @@
+{
+  "fetch_time": "2026-12-22T02:17:33.161186",
+  "hkex_short_selling": null,
+  "sfc_short_position": null,
+  "stock_prices": [
+    {
+      "date": "2026-12-08",
+      "close": 24.96,
+      "volume": 176629048,
+      "high": 25.36,
+      "low": 24.24,
+      "open": 24.24
+    },
+    {
+      "date": "2026-12-09",
+      "close": 24.66,
+      "volume": 104596583,
+      "high": 25.38,
+      "low": 24.64,
+      "open": 25.02
+    },
+    {
+      "date": "2026-12-10",
+      "close": 24.28,
+      "volume": 86986340,
+      "high": 24.72,
+      "low": 24.24,
+      "open": 24.52
+    },
+    {
+      "date": "2026-12-11",
+      "close": 24.1,
+      "volume": 114900514,
+      "high": 24.28,
+      "low": 23.72,
+      "open": 23.8
+    },
+    {
+      "date": "2026-12-14",
+      "close": 25.2,
+      "volume": 153769295,
+      "high": 25.54,
+      "low": 24.32,
+      "open": 24.34
+    },
+    {
+      "date": "2026-12-15",
+      "close": 25.1,
+      "volume": 81869965,
+      "high": 25.36,
+      "low": 24.84,
+      "open": 24.9
+    },
+    {
+      "date": "2026-12-16",
+      "close": 24.64,
+      "volume": 73791310,
+      "high": 24.94,
+      "low": 24.36,
+      "open": 24.94
+    },
+    {
+      "date": "2026-12-17",
+      "close": 24.16,
+      "volume": 90579089,
+      "high": 24.62,
+      "low": 24.14,
+      "open": 24.4
+    },
+    {
+      "date": "2026-12-18",
+      "close": 24.22,
+      "volume": 104761651,
+      "high": 24.78,
+      "low": 24.14,
+      "open": 24.4
+    },
+    {
+      "date": "2026-12-21",
+      "close": NaN,
+      "volume": 105200376,
+      "high": NaN,
+      "low": NaN,
+      "open": NaN
+    }
+  ],
+  "events": [
+    {
+      "date": "21/12/2026",
+      "title": "Announcements and Notices - [Discloseable Transaction / Connected Transaction / Placing / Issue of S...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101532.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Announcements and Notices - [Inside Information / Other - Litigation]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101446.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Announcements and Notices - [Rights Issue / Trading Arrangements (other than Change in Board Lot Siz...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101438.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Circulars - [Other]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101436.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Announcements and Notices - [Announcement by Offeree Company under the Takeovers Code]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101428.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Circulars - [Other]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101396.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Documents on Display",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101332.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Proxy Forms",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101320.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Circulars - [Major Transaction]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101316.pdf"
+    },
+    {
+      "date": "21/12/2026",
+      "title": "Announcements and Notices - [Notice of EGM/SGM / Closure of Books or Change of Book Closure Period]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1221/2026122101306.pdf"
+    }
+  ]
+}
