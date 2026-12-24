@@ -1,16 +1,8 @@
 {
-  "fetch_time": "2026-12-24T00:03:26.713486",
+  "fetch_time": "2026-12-24T23:58:43.131043",
   "hkex_short_selling": null,
   "sfc_short_position": null,
   "stock_prices": [
-    {
-      "date": "2026-12-10",
-      "close": 24.28,
-      "volume": 86986340,
-      "high": 24.72,
-      "low": 24.24,
-      "open": 24.52
-    },
     {
       "date": "2026-12-11",
       "close": 24.1,
@@ -77,73 +69,81 @@
     },
     {
       "date": "2026-12-23",
-      "close": NaN,
-      "volume": 109126429,
-      "high": NaN,
-      "low": NaN,
-      "open": NaN
+      "close": 24.7,
+      "volume": 109116429,
+      "high": 25.34,
+      "low": 24.52,
+      "open": 24.52
+    },
+    {
+      "date": "2026-12-24",
+      "close": 25.28,
+      "volume": 65660182,
+      "high": 25.48,
+      "low": 24.48,
+      "open": 24.5
     }
   ],
   "events": [
     {
-      "date": "23/12/2026",
-      "title": "Announcements and Notices - [Concentration of Shareholdings]",
+      "date": "24/12/2026",
+      "title": "Announcements and Notices - [Issue of Shares under a General Mandate]",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301441.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401325.pdf"
     },
     {
-      "date": "23/12/2026",
-      "title": "Company Information Sheet",
-      "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301323.pdf"
-    },
-    {
-      "date": "23/12/2026",
-      "title": "Announcements and Notices - [Transfer of listing from GEM to Main Board]",
-      "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301223.pdf"
-    },
-    {
-      "date": "23/12/2026",
-      "title": "Announcements and Notices - [Results of AGM]",
+      "date": "24/12/2026",
+      "title": "Announcements and Notices - [Final Results / Other - Miscellaneous]",
       "type": "earnings",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301215.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401311.pdf"
     },
     {
-      "date": "23/12/2026",
-      "title": "Announcements and Notices - [Delay in Dispatch of Circular or other Document / Continuing Connected ...",
+      "date": "24/12/2026",
+      "title": "Announcements and Notices - [Rights Issue]",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301207.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401265.pdf"
     },
     {
-      "date": "23/12/2026",
-      "title": "Next Day Disclosure Returns - [Others]",
+      "date": "24/12/2026",
+      "title": "Announcements and Notices - [Issue of Shares under a General Mandate]",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301203.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401159.pdf"
     },
     {
-      "date": "23/12/2026",
-      "title": "Announcements and Notices - [Results of EGM/SGM]",
+      "date": "24/12/2026",
+      "title": "Announcements and Notices - [Change in Auditors]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122401157.pdf"
+    },
+    {
+      "date": "24/12/2026",
+      "title": "Announcements and Notices - [Inside Information]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122400971.pdf"
+    },
+    {
+      "date": "24/12/2026",
+      "title": "Announcements and Notices - [Interim Results]",
       "type": "earnings",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301199.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122400821.pdf"
     },
     {
-      "date": "23/12/2026",
-      "title": "Announcements and Notices - [Placing / Issue of Shares under a General Mandate]",
+      "date": "24/12/2026",
+      "title": "Circulars - [Other]",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301135.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122400769.pdf"
     },
     {
-      "date": "23/12/2026",
-      "title": "Constitutional Documents",
+      "date": "24/12/2026",
+      "title": "Circulars - [Other]",
       "type": "other",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301121.pdf"
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122400761.pdf"
     },
     {
-      "date": "23/12/2026",
-      "title": "Announcements and Notices - [Results of EGM/SGM]",
-      "type": "earnings",
-      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1223/2026122301107.pdf"
+      "date": "24/12/2026",
+      "title": "Documents on Display",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1224/2026122400732.pdf"
     }
   ]
 }
