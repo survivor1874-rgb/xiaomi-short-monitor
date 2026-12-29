@@ -1,0 +1,149 @@
+{
+  "fetch_time": "2026-12-30T00:50:31.215309",
+  "hkex_short_selling": null,
+  "sfc_short_position": null,
+  "stock_prices": [
+    {
+      "date": "2026-12-15",
+      "close": 25.1,
+      "volume": 81869965,
+      "high": 25.36,
+      "low": 24.84,
+      "open": 24.9
+    },
+    {
+      "date": "2026-12-16",
+      "close": 24.64,
+      "volume": 73791310,
+      "high": 24.94,
+      "low": 24.36,
+      "open": 24.94
+    },
+    {
+      "date": "2026-12-17",
+      "close": 24.16,
+      "volume": 90579089,
+      "high": 24.62,
+      "low": 24.14,
+      "open": 24.4
+    },
+    {
+      "date": "2026-12-18",
+      "close": 24.22,
+      "volume": 104761651,
+      "high": 24.78,
+      "low": 24.14,
+      "open": 24.4
+    },
+    {
+      "date": "2026-12-21",
+      "close": 24.7,
+      "volume": 105218376,
+      "high": 24.78,
+      "low": 24.26,
+      "open": 24.26
+    },
+    {
+      "date": "2026-12-22",
+      "close": 24.46,
+      "volume": 64838873,
+      "high": 24.84,
+      "low": 24.2,
+      "open": 24.6
+    },
+    {
+      "date": "2026-12-23",
+      "close": 24.7,
+      "volume": 109116429,
+      "high": 25.34,
+      "low": 24.52,
+      "open": 24.52
+    },
+    {
+      "date": "2026-12-24",
+      "close": 25.22,
+      "volume": 0,
+      "high": 25.22,
+      "low": 25.22,
+      "open": 25.22
+    },
+    {
+      "date": "2026-12-28",
+      "close": 23.94,
+      "volume": 153755747,
+      "high": 25.04,
+      "low": 23.82,
+      "open": 25.0
+    },
+    {
+      "date": "2026-12-29",
+      "close": NaN,
+      "volume": 67047823,
+      "high": NaN,
+      "low": NaN,
+      "open": NaN
+    }
+  ],
+  "events": [
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Date of Board Meeting]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901623.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Final Results]",
+      "type": "earnings",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901589.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Inside Information]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901443.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Announcement by Offeree Company under the Takeovers Code / Announcement...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901128.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Continuing Connected Transaction]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901102.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Next Day Disclosure Returns - [Others]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122901006.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Notification of USM Specified Date]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122900976.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Company Information Sheet",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122900810.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Change in Registered Address or Office, Registered Place of Business in...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122900792.pdf"
+    },
+    {
+      "date": "29/12/2026",
+      "title": "Announcements and Notices - [Discloseable Transaction]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1229/2026122900720.pdf"
+    }
+  ]
+}
