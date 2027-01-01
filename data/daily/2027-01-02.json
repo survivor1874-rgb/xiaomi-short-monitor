@@ -1,0 +1,155 @@
+{
+  "fetch_time": "2027-01-02T00:57:53.753892",
+  "hkex_short_selling": null,
+  "sfc_short_position": {
+    "report_date": "2026-12-24",
+    "stock_code": "1810",
+    "stock_name": "XIAOMI",
+    "short_position_shares": 1036569748,
+    "short_position_value_hkd": 26204483229
+  },
+  "stock_prices": [
+    {
+      "date": "2026-12-17",
+      "close": 24.16,
+      "volume": 90579089,
+      "high": 24.62,
+      "low": 24.14,
+      "open": 24.4
+    },
+    {
+      "date": "2026-12-18",
+      "close": 24.22,
+      "volume": 104761651,
+      "high": 24.78,
+      "low": 24.14,
+      "open": 24.4
+    },
+    {
+      "date": "2026-12-21",
+      "close": 24.7,
+      "volume": 105218376,
+      "high": 24.78,
+      "low": 24.26,
+      "open": 24.26
+    },
+    {
+      "date": "2026-12-22",
+      "close": 24.46,
+      "volume": 64838873,
+      "high": 24.84,
+      "low": 24.2,
+      "open": 24.6
+    },
+    {
+      "date": "2026-12-23",
+      "close": 24.7,
+      "volume": 109116429,
+      "high": 25.34,
+      "low": 24.52,
+      "open": 24.52
+    },
+    {
+      "date": "2026-12-24",
+      "close": 25.22,
+      "volume": 0,
+      "high": 25.22,
+      "low": 25.22,
+      "open": 25.22
+    },
+    {
+      "date": "2026-12-28",
+      "close": 23.94,
+      "volume": 153755747,
+      "high": 25.04,
+      "low": 23.82,
+      "open": 25.0
+    },
+    {
+      "date": "2026-12-29",
+      "close": 23.98,
+      "volume": 67027423,
+      "high": 24.38,
+      "low": 23.88,
+      "open": 24.2
+    },
+    {
+      "date": "2026-12-30",
+      "close": 24.12,
+      "volume": 80026900,
+      "high": 24.42,
+      "low": 23.84,
+      "open": 23.98
+    },
+    {
+      "date": "2026-12-31",
+      "close": 24.46,
+      "volume": 0,
+      "high": 24.46,
+      "low": 24.46,
+      "open": 24.46
+    }
+  ],
+  "events": [
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [Non-compliance with INED Requirements or INED Failing to Meet Independe...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102331.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [Non-compliance with INED Requirements or INED Failing to Meet Independe...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102317.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [Final Results]",
+      "type": "earnings",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102311.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [Inside Information / Other - Business Update / Suspension]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102289.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Company Information Sheet",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102287.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [List of Directors and their Role and Function]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102283.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [Change in Directors or of Important Executive Functions or Responsibili...",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102275.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Company Information Sheet",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102165.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [Interim Results]",
+      "type": "earnings",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102155.pdf"
+    },
+    {
+      "date": "31/12/2026",
+      "title": "Announcements and Notices - [List of Directors and their Role and Function]",
+      "type": "other",
+      "pdf_url": "https://www1.hkexnews.hk/listedco/listconews/gem/2026/1231/2026123102151.pdf"
+    }
+  ]
+}
